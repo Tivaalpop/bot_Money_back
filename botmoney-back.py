@@ -19,7 +19,7 @@ from telebot import types
 # ==============================================================================
 # 1) الإعدادات الأساسية
 # ==============================================================================
-BOT_TOKEN = os.getenv("MB_BOT_TOKEN", "9069887960:AAHcLRrtEkqeVSnZV4ZR5-TX7dUx2cv9b4I")
+BOT_TOKEN = os.getenv("MB_BOT_TOKEN", "")
 ADMIN_IDS = {
     int(x)
     for x in os.getenv("MB_ADMIN_IDS", "1444139300").split(",")
