@@ -19,10 +19,10 @@ from telebot import types
 # ==============================================================================
 # 1) الإعدادات الأساسية
 # ==============================================================================
-BOT_TOKEN = os.getenv("MB_BOT_TOKEN", "PUT_YOUR_TELEGRAM_BOT_TOKEN_HERE")
+BOT_TOKEN = os.getenv("MB_BOT_TOKEN", "9069887960:AAHcLRrtEkqeVSnZV4ZR5-TX7dUx2cv9b4I")
 ADMIN_IDS = {
     int(x)
-    for x in os.getenv("MB_ADMIN_IDS", "123456789").split(",")
+    for x in os.getenv("MB_ADMIN_IDS", "1444139300").split(",")
     if x.strip().isdigit()
 }
 DB_PATH = os.getenv("MB_DB_PATH", "moneyback_ultra_v2.db")
